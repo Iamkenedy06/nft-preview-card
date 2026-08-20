@@ -92,7 +92,7 @@ p{
 .time{
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 7px;
 }
 
 .time img{
